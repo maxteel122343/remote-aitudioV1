@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RemoteWork</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_companies">Companies</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_boards">Boards</string>
+    <string name="nav_saved">Saved</string>
+    <string name="action_open_website">Website</string>
+    <string name="action_apply_careers">Careers</string>
+    <string name="action_open_link">Open Link</string>
+    <string name="action_bookmark">Save</string>
+    <string name="action_unbookmark">Saved</string>
+    <string name="search_placeholder">Search companies, jobs, tech, or resources…</string>
+    <string name="sources_title">Source Catalog &amp; Licenses</string>
+</resources>

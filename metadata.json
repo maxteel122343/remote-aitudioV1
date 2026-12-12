@@ -1,0 +1,8 @@
+{
+  "name": "Remix remote-work-sources-19",
+  "description": "Imported from GitHub: maxteel122343/remote-work-sources-19",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
